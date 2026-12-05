@@ -1,0 +1,17 @@
+{
+  "name": "real-pudak-member-zone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REAL PUDAK Member Zone - membership, meeting attendance and XP ranks",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1"
+  }
+}
